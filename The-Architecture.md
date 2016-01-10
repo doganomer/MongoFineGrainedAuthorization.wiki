@@ -1,5 +1,3 @@
-Welcome to the MongoFineGrainedAuthorization wiki!
-
 The proposed system takes the privilege control out of the application by running as a proxy between the application and the database. In addition, it uses ABAC mechanism by utilizing the XACML. With the proposed system, the main use case scenario would be as follows:
 
 > 1 User invokes an action which would result in a database access.
