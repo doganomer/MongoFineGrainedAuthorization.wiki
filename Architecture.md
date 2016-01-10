@@ -1,5 +1,7 @@
 The proposed system takes the privilege control out of the application by running as a proxy between the application and the database. In addition, it uses ABAC mechanism by utilizing the XACML. With the proposed system, the main use case scenario would be as follows:
 
+![](https://github.com/doganomer/MongoFineGrainedAuthorization/blob/master/HighLevelArchitecture.png)
+
 > 1 User invokes an action which would result in a database access.
 
 > 2 Application in use processes the request and sends a request to the database management system. Application does not check the privileges of the user.
@@ -15,5 +17,3 @@ The proposed system takes the privilege control out of the application by runnin
 > 7 Database proxy takes the results from the database and passes them to the application.
 
 > 8 Application informs the user about the result of the action.
-
-![](https://github.com/doganomer/MongoFineGrainedAuthorization/blob/master/HighLevelArchitecture.png)
