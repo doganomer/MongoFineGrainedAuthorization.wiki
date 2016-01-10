@@ -17,3 +17,5 @@ The proposed system takes the privilege control out of the application by runnin
 > 7 Database proxy takes the results from the database and passes them to the application.
 
 > 8 Application informs the user about the result of the action.
+
+![](https://github.com/doganomer/MongoFineGrainedAuthorization/blob/master/HighLevelArchitecture.png)
