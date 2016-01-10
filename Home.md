@@ -8,4 +8,4 @@ The idea is to provide an externalized and fine grained access control mechanism
 
 > * To achieve fine grained access control so that attribute level access control rules can be applied.
 
-See ... for a conceptual view.
+See [The Architecture Page](https://github.com/doganomer/MongoFineGrainedAuthorization/wiki/The-Architecture) for a conceptual view.
